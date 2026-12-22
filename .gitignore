@@ -1,0 +1,13 @@
+/private/
+*.env
+.env*
+*.db*
+*.sqlite*
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+*.png
+*.pem
+*.key
+.DS_Store
