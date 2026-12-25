@@ -11,3 +11,6 @@ __pycache__/
 *.pem
 *.key
 .DS_Store
+
+!icon-192.png
+!icon-512.png
